@@ -1,39 +1,5 @@
-<!doctype html>
-<html lang="bn">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#075e54">
-  <title>Santa Akter — WhatsApp Sessions</title>
-  <link rel="stylesheet" href="/style.css">
-  <script src="/app.js" defer></script>
-</head>
-<body>
-  <header>
-    <div class="brand">Santa Akter</div>
-    <div class="subtitle">WhatsApp Session Dashboard</div>
-  </header>
-  <main>
-    <section class="login panel">
-      <h1>Admin Access</h1>
-      <p>নিজের Session পরিচালনার জন্য Admin Key দিন।</p>
-      <label for="adminKey">Admin Secret Key</label>
-      <input id="adminKey" type="password" autocomplete="current-password" placeholder="আপনার Admin Key">
-      <button id="saveKey">Connect Dashboard</button>
-      <p id="loginStatus" class="muted" aria-live="polite"></p>
-    </section>
-
-    <section id="dashboard" hidden>
-      <div class="summary panel">
-        <div><strong id="activeCount">0</strong><span>Active</span></div>
-        <div><strong>50</strong><span>Saved slots</span></div>
-        <div><strong id="activeLimit">5</strong><span>Concurrent limit</span></div>
-        <button id="refresh" class="secondary">Refresh</button>
-      </div>
-      <p class="notice">একবারে সীমিত সংখ্যক Session চালু হবে। অন্যগুলো সংরক্ষিত থাকবে; প্রয়োজনমতো Start করুন।</p>
-      <div id="accounts" class="accounts"></div>
-    </section>
-  </main>
-  <footer>ব্যবহার করুন শুধু নিজের WhatsApp অ্যাকাউন্টে এবং নিজের অনুমোদনে।</footer>
-</body>
-</html>
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WhatsApp Account Admin</title><link rel="stylesheet" href="/style.css"></head>
+<body><main class="wrap"><header><h1>WhatsApp Account Manager</h1><p>নিজের WhatsApp অ্যাকাউন্টগুলোর সংযোগ পরিচালনা করুন</p></header>
+<section class="panel login"><label for="adminKey">Admin Key</label><div class="login-row"><input id="adminKey" type="password" placeholder="আপনার Admin Key"><button id="saveKey">Login</button></div><p id="loginStatus">Admin Key দিন।</p></section>
+<section id="dashboard" hidden><div class="panel summary"><div>Active accounts<strong><span id="activeCount">0</span> / <span id="activeLimit">0</span></strong></div><button id="refresh" class="secondary">Refresh</button></div><div id="accounts" class="accounts"></div></section>
+<footer>শুধু নিজের বা অনুমতি আছে এমন অ্যাকাউন্ট যুক্ত করুন।</footer></main><script src="/app.js"></script></body></html>
